@@ -9,6 +9,7 @@ public class Main {
         audio.setNome();
         audio.setDuracao();
         audio.setResposta();
+
         audio.setLikes();
         audio.setReproducoes();
 
@@ -26,6 +27,8 @@ public class Main {
 //            } else {
 //
 //            }
+
+            //Git
         }
     }
 }
