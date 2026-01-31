@@ -10,14 +10,21 @@ public class PodcastAlura extends AudioAlura {
         tema = read.nextLine();
     }
 
+    private String getTema() {
+        return tema;
+    }
+
     public void setParticipantes() {
         System.out.println("Haviam quantos participantes?");
         participantes = read.nextInt();
     }
 
+    private int getParticipantes() {
+        return participantes;
+    }
+
     public void mostrar(){
-        getNome();
-        System.out.println("O podcast tem um total de "+ getReproducoes());
-        System.out.println("Com um total de "+ getLikes() + " Likes");
+        System.out.println("O podcast "+ getNome() +" tem um total de "+ getReproducoes() + " reproduções");
+        System.out.println("Com um total de "+ getLikes() + " Likes e "+ getParticipantes() + " participantes, sendo o tema alvo "+ getTema());
     }
 }

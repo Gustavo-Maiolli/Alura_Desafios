@@ -64,6 +64,7 @@ public class AudioAlura {
     public void setReproducoes() {
         System.out.println("Qual o total de reproduções?");
         reproducoes = read.nextInt();
+        read.nextLine();
     }
 
     public int getLikes() {

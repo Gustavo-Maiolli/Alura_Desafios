@@ -16,6 +16,16 @@ public class Main {
             audio.setTema();
             audio.setParticipantes();
             audio.mostrar();
+        } else {
+            MusicaAlura musica = new MusicaAlura();
+            musica.setArtista();
+            musica.setAlbum();
+//            if (musica.getAlbum() == true){
+//                musica.setNome();
+//                audio.mostrar();
+//            } else {
+//
+//            }
         }
     }
 }
